@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+ul {
+  margin-top: 15px;
+}
+
+li {
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+li:hover {
+  color: blue;
+}
+
+#item-details {
+  margin-top: 20px;
+  font-weight: bold;
+}
